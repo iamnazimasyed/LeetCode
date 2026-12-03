@@ -1,10 +1,8 @@
 class Solution:
     def containsDuplicate(self, nums: List[int]) -> bool:
-        seen = {}
-        for i,value in enumerate(nums):
-            if value in seen:
+        seen = set()
+        for num in nums:
+            if num in seen:
                 return True
-                break
-            seen[value] = i
-        else:
-            return False
+            seen.add(num)
+        return False
