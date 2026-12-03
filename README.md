@@ -9,6 +9,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/iamnazimasyed/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/iamnazimasyed/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/iamnazimasyed/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/iamnazimasyed/LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/iamnazimasyed/LeetCode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/iamnazimasyed/LeetCode/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/iamnazimasyed/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -26,6 +27,7 @@
 | [0001-two-sum](https://github.com/iamnazimasyed/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/iamnazimasyed/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/iamnazimasyed/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/iamnazimasyed/LeetCode/tree/master/0217-contains-duplicate) |
 | [0771-jewels-and-stones](https://github.com/iamnazimasyed/LeetCode/tree/master/0771-jewels-and-stones) |
 ## Divide and Conquer
 |  |
@@ -36,6 +38,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/iamnazimasyed/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/iamnazimasyed/LeetCode/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/iamnazimasyed/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Counting
 |  |
