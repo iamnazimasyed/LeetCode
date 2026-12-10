@@ -21,6 +21,7 @@
 | [2016-maximum-difference-between-increasing-elements](https://github.com/iamnazimasyed/LeetCode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/iamnazimasyed/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/iamnazimasyed/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2295-replace-elements-in-an-array](https://github.com/iamnazimasyed/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,6 +30,7 @@
 | [0169-majority-element](https://github.com/iamnazimasyed/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/iamnazimasyed/LeetCode/tree/master/0217-contains-duplicate) |
 | [0771-jewels-and-stones](https://github.com/iamnazimasyed/LeetCode/tree/master/0771-jewels-and-stones) |
+| [2295-replace-elements-in-an-array](https://github.com/iamnazimasyed/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -50,6 +52,7 @@
 | [0412-fizz-buzz](https://github.com/iamnazimasyed/LeetCode/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/iamnazimasyed/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/iamnazimasyed/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/iamnazimasyed/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Database
 |  |
 | ------- |
