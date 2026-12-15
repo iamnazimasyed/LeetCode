@@ -7,11 +7,8 @@ class Solution:
             digit = n % 10 
             rev = rev*10 + digit
             n = n // 10
-        if rev == original:
-            return True
-        else:
-            return False
-
+        return rev == original
+  
                 
 
       
