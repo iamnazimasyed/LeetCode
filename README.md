@@ -67,6 +67,7 @@
 | [0009-palindrome-number](https://github.com/iamnazimasyed/LeetCode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/iamnazimasyed/LeetCode/tree/master/0050-powx-n) |
 | [0412-fizz-buzz](https://github.com/iamnazimasyed/LeetCode/tree/master/0412-fizz-buzz) |
+| [0507-perfect-number](https://github.com/iamnazimasyed/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/iamnazimasyed/LeetCode/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/iamnazimasyed/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/iamnazimasyed/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
