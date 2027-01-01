@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/iamnazimasyed/LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/iamnazimasyed/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/iamnazimasyed/LeetCode/tree/master/0035-search-insert-position) |
+| [0051-n-queens](https://github.com/iamnazimasyed/LeetCode/tree/master/0051-n-queens) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/iamnazimasyed/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/iamnazimasyed/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/iamnazimasyed/LeetCode/tree/master/0169-majority-element) |
@@ -150,4 +151,12 @@
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/iamnazimasyed/LeetCode/tree/master/2427-number-of-common-factors) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/iamnazimasyed/LeetCode/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/iamnazimasyed/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
